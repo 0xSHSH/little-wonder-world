@@ -1,0 +1,17 @@
+build/
+.dart_tool/
+*.jks
+*.keystore
+key.properties
+ios/Pods/
+.flutter-plugins*
+.idea/
+*.iml
+android/local.properties
+android/.gradle/
+android/key.properties
+ios/Flutter/Generated.xcconfig
+ios/Flutter/flutter_export_environment.sh
+*.p12
+*.mobileprovision
+.DS_Store

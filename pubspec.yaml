@@ -1,0 +1,27 @@
+name: little_wonder_world
+description: Offline-first, ad-free, child-safe play and learning game for ages 1-5.
+publish_to: none
+version: 0.1.0+1
+environment:
+  sdk: ">=3.6.0 <4.0.0"
+  flutter: ">=3.27.0"
+dependencies:
+  flutter:
+    sdk: flutter
+  flame: ^1.18.0          # 2D engine. Pin exact version after `flutter pub get`.
+  audioplayers: ^6.0.0    # Local audio only (bundled files + generated sounds).
+  shared_preferences: ^2.2.0   # Local settings/progress. No cloud.
+  url_launcher: ^6.2.0    # Parent-area links only (privacy/support), behind the gate.
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/audio/sfx/
+    - assets/audio/voice/en/
+    - assets/audio/notes/
+    - assets/audio/char/
+    - assets/audio/music/
+    - assets/art/
