@@ -68,12 +68,16 @@ void main() {
   });
 
   group('parent area', () {
-    testWidgets('switches and dropdowns change real settings', (t) async {
+    testWidgets('accessibility switches change real settings', (t) async {
       final env = await makeEnv();
       await t.pumpWidget(wrap(env, const ParentScreen()));
+      await t.scrollUntilVisible(find.text('Reduced motion'), 240, scrollable: find.byType(Scrollable).first);
+      await t.pumpAndSettle();
       await t.tap(find.widgetWithText(SwitchListTile, 'Reduced motion'));
       await t.pump();
       expect(env.settings.settings.reducedMotion, isTrue);
+      await t.scrollUntilVisible(find.text('High contrast'), 240, scrollable: find.byType(Scrollable).first);
+      await t.pumpAndSettle();
       await t.tap(find.widgetWithText(SwitchListTile, 'High contrast'));
       await t.pump();
       expect(env.settings.settings.highContrast, isTrue);

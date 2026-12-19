@@ -1,18 +1,18 @@
 # Release checklists
-Legend: PASS only if verified in this environment. Nothing below has been compiled, run on a device, or checked by Apple/Google.
+See README.md and the latest Mobile checks run for build results. Store approval and physical device checks are separate.
 
 ## Product / engineering
 | Item | Status |
 |---|---|
 | 5 worlds, 8 mini-games, 4 characters, procedural art, offline audio, localization architecture, parent area | Implemented in code; UNVERIFIED at runtime |
-| `flutter analyze` clean | NEEDS HUMAN ACTION (never run) |
-| `flutter test` passes | NEEDS HUMAN ACTION (never run) |
+| `flutter analyze` clean | See Mobile checks for this commit |
+| `flutter test` passes | See Mobile checks for this commit |
 | Static audit (tool/audit.py: imports, brackets, keys, enum coverage, no emoji in UI) | PASS (lint only, not a compiler) |
-| Debug APK / AAB / iOS archive built | NEEDS HUMAN ACTION |
+| Debug APK and unsigned iOS | See Mobile checks. Signed packages pending |
 | Low-end Android, iPhone, iPad performance (60 fps target) | NEEDS HUMAN ACTION |
 | TalkBack / VoiceOver pass | NEEDS HUMAN ACTION |
 | Test with real children | NEEDS HUMAN ACTION |
-| Real voice recordings, final art, music | NEEDS HUMAN ACTION |
+| Audio and art | Synthetic English voice, original music and launcher icons included. Device review pending |
 | Hindi / Marathi / Spanish | NEEDS HUMAN ACTION |
 
 ## Apple

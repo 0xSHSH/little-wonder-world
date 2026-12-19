@@ -53,6 +53,6 @@ const Map<String, String> stringsEn = {
   'privacyBody': 'Little Wonder World works offline. The game saves preferences, play time and activity counts on this device. It does not send them to us. Device backups may include these settings. There are no accounts, ads, purchases or tracking tools. Choose Erase all data and settings in the parent area to clear local records.',
   'supportBody': 'For sound, check device volume and the master and voice sliders here. Tap the speaker during play to repeat instructions. To play after a session ends, select Start a new session. If the app freezes, close and reopen it. To keep your preferences, use Erase progress only when resetting play counts.',
   'privacy': 'Privacy policy', 'support': 'Support',
-  'voiceNote': 'Spoken lines use recorded voice files when they are installed. Otherwise the game shows the words on screen and plays a soft sound.',
+  'voiceNote': 'English instructions use a computer-generated voice stored on your device. Captions stay visible even when voice volume is off.',
   'noData': 'No ads, no tracking, no accounts. Everything stays on this device.',
 };
