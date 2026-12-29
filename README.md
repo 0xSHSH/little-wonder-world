@@ -103,3 +103,10 @@ Narration was generated with [Piper’s LJSpeech medium voice](https://huggingfa
 Verify app identifiers, configure release signing outside source control and test on physical phones and tablets. Check narration, accessibility, parental controls and session limits. Review and publish the privacy and support pages, then pass their HTTPS addresses using `--dart-define=PRIVACY_URL=...` and `--dart-define=SUPPORT_URL=...`. Complete the [release checklist](docs/CHECKLISTS.md) before submission.
 
 [MIT license](LICENSE)
+
+
+---
+
+If you found this repository useful, you can support [Shanmukh Sharma’s open-source work](https://buymeacoffee.com/shanmukhsharma).
+
+[![Buy me a coffee](https://img.shields.io/badge/Buy_me_a_coffee-FFDD00?style=flat-square&logo=buymeacoffee&logoColor=000000)](https://buymeacoffee.com/shanmukhsharma)
